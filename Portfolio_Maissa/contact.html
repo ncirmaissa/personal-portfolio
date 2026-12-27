@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contactez Maissa NCIR pour toute question ou opportunité de collaboration.">
+    <title>Contact | Maissa NCIR</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-brand">MAISSA NCIR</a>
+
+            <nav class="nav-links">
+                <a href="index.html">Accueil</a>
+                <a href="education.html">Formation</a>
+                <a href="experience.html">Expériences</a>
+                <a href="activities.html">Activités</a>
+                <a href="quiz.html">Quiz</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="contact-section">
+            <div class="container">
+
+                <div class="contact-header">
+                    <h1>Entrons en contact</h1>
+                    <p>
+                        Une question, une proposition ou une opportunité ?
+                        N'hésitez pas à m'envoyer un message.
+                    </p>
+                </div>
+
+                <div class="contact-container">
+
+                    <div class="contact-info">
+                        <h2>Mes coordonnées</h2>
+                        <p>
+                            Vous pouvez me contacter directement
+                            ou utiliser le formulaire.
+                        </p>
+
+                        <div class="contact-details">
+
+                            <div class="contact-item">
+                                <i class="fa-solid fa-envelope"></i>
+                                <div>
+                                    <strong>Email</strong>
+                                    <a href="mailto:ncirmaissa73@gmail.com">
+                                        ncirmaissa73@gmail.com
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <i class="fa-solid fa-phone"></i>
+                                <div>
+                                    <strong>Téléphone</strong>
+                                    <a href="tel:+21654158568">
+                                        +216 54 158 568
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <div>
+                                    <strong>Localisation</strong>
+                                    <span>Sfax, Tunisie</span>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <i class="fa-brands fa-github"></i>
+                                <div>
+                                    <strong>GitHub</strong>
+                                    <a href="https://github.com/ncirmaissa"
+                                       target="_blank"
+                                       rel="noopener noreferrer">
+                                        Voir mon profil
+                                    </a>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container">
+                        <h2>Envoyer un message</h2>
+                        <p>Je vous répondrai dès que possible.</p>
+
+                        <form
+                            id="contact-form"
+                            class="contact-form"
+                            action="https://formspree.io/f/xgaypjnp"
+                            method="POST"
+                        >
+
+                            <div class="form-group">
+                                <label for="name">Nom complet</label>
+                                <input
+                                    type="text"
+                                    id="name"
+                                    name="name"
+                                    placeholder="Votre nom"
+                                    autocomplete="name"
+                                    required
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Adresse e-mail</label>
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="exemple@email.com"
+                                    autocomplete="email"
+                                    required
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Sujet</label>
+                                <input
+                                    type="text"
+                                    id="subject"
+                                    name="subject"
+                                    placeholder="Objet de votre message"
+                                    required
+                                >
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea
+                                    id="message"
+                                    name="message"
+                                    placeholder="Écrivez votre message ici..."
+                                    rows="6"
+                                    required
+                                ></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary" id="contact-submit">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                Envoyer le message
+                            </button>
+
+                            <p
+                                id="contact-feedback"
+                                class="contact-feedback"
+                                role="status"
+                                aria-live="polite"
+                            ></p>
+
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Maissa NCIR. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
